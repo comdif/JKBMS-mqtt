@@ -3,6 +3,20 @@
 ![Home Assistant](https://shields.io)
 ![MQTT](https://shields.io)
 ![Bash](https://shields.io)
+![Python](https://shields.io)
+
+> [!IMPORTANT]
+> ### 🆕 NEW : Version Python autonome avec MQTT Discovery (`jk-ha.py`)
+>
+> **[FR]** Une nouvelle implémentation complète en Python (`jk-ha.py`) est désormais disponible ! Elle remplace avantageusement le script shell (`jk.sh`) en apportant :
+> * **Auto-découverte Home Assistant (MQTT Discovery)** : Création automatique de l'appareil et de toutes ses entités sans aucune configuration manuelle dans `configuration.yaml`.
+> * **Lecture directe en Python** : Communication Modbus RTU native (plus besoin de `mbpoll` ni `mosquitto-clients`), nécessitant uniquement `pyserial` et `paho-mqtt`.
+> * **Données enrichies** : Remontée du **SOH**, des **alarmes**, de **5 sondes de température**, ainsi que des **seuils de protection** du BMS (UVP, OVP, OTP, etc.).
+>
+> **[EN]** A brand-new standalone Python script (`jk-ha.py`) is now available! It upgrades the legacy shell script (`jk.sh`) with:
+> * **Home Assistant MQTT Discovery**: Automatically registers the device and all sensors—no manual `configuration.yaml` editing required.
+> * **Native Modbus RTU**: Communicates directly over serial without external CLI tools (`mbpoll`), requiring only `pyserial` and `paho-mqtt`.
+> * **Extended Telemetry**: Exposes **SOH**, **alarms**, **5 temperature probes**, and BMS **protection settings** (UVP, OVP, OTP, etc.).
 
 ## Description
 
